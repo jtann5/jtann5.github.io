@@ -58,6 +58,8 @@ document.addEventListener('DOMContentLoaded', () => {
         if (activeAudio && activeAudio !== audio) {
           activeAudio.pause();
           activePlayer.classList.remove('is-playing');
+          const activeButton = activePlayer.querySelector('.audio-play-button');
+          activeButton.setAttribute('aria-label', activeButton.getAttribute('aria-label').replace('Pause', 'Play'));
           activePlayer.querySelector('.audio-status').textContent = 'Paused';
         }
         await audio.play();
