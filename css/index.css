@@ -50,7 +50,7 @@
   align-items: center;
   gap: 9px;
   color: var(--text-strong);
-  font-size: 19px;
+  font-size: 21px;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -420,7 +420,7 @@
   }
 
   .home-page nav .logo {
-    font-size: 18px;
+    font-size: 19px;
   }
 
   .home-page nav ul {
